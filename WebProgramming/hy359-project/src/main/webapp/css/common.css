@@ -1,0 +1,16 @@
+.alert[data-id] {
+    display: none;
+}
+
+.btn-link {
+    padding: 0;
+}
+
+.action-strip {
+    display: flex;
+    gap: 0.5rem;
+}
+
+body {
+    min-height: 100vh;
+}

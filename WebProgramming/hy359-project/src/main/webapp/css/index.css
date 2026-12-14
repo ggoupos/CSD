@@ -1,0 +1,15 @@
+form[data-logged-in-as=""] #edit-profile-header,
+form:not([data-logged-in-as=""]) #sign-up-header,
+form:not([data-logged-in-as ="keepers"]) #keeper-header{
+    display: none;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+#form {
+    flex: 1 1 auto;
+}

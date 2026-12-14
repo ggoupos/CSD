@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add pet</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <script src="http://www.openlayers.org/api/OpenLayers.js"></script>
+
+    <link rel="stylesheet" href="css/common.css">
+
+    <script src="js/common.js"></script>
+</head>
+<body>
+    <form class="py-5 container" onsubmit="handleSubmit(event)">
+        <h1>Add pet</h1>
+        <a class="btn btn-link" href="/project/index.html">Return to profile</a>
+
+        <div class="row g-3 pt-3">
+            <div class="col-lg-3 col-md-6">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name">
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label for="breed" class="form-label">Breed</label>
+                <input type="text" class="form-control" id="breed" name="breed">
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label class="form-label">Type</label>
+                <div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="type" id="type-dog" value="dog" checked>
+                        <label class="form-check-label" for="type-dog">Dog</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="type" id="type-cat" value="cat">
+                        <label class="form-check-label" for="type-cat">Cat</label>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label class="form-label">Gender</label>
+                <div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="gender-male" value="male" checked>
+                        <label class="form-check-label" for="gender-male">Male</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="gender-female" value="female">
+                        <label class="form-check-label" for="gender-female">Female</label>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label for="birthYear" class="form-label">Birth year</label>
+                <input type="number" class="form-control" id="birthYear" name="birthYear" min="1000" max="9999" step="1">
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label for="weight" class="form-label">Weight</label>
+                <input type="number" class="form-control" id="weight" name="weight" min="0" max="999" step="0.5">
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label for="description" class="form-label">Description</label>
+                <input type="text" class="form-control" id="description" name="description">
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <label for="photoUrl" class="form-label">Photo URL</label>
+                <input type="text" class="form-control" id="photoUrl" name="photoUrl">
+            </div>
+        </div>
+        <div class="row g-3 pt-3">
+            <div class="col-auto">
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </div>
+    </form>
+    <script src="js/addPet.js"></script>
+</body>
+</html>
